@@ -61,7 +61,7 @@ More detailed description of these nodes' work is available from [Automapping](h
 
     The percentage of white cells. This parameter is used by the node during finding of white-grey frontiers.
 
-* ~grey_perc (double, default: 40.0)
+* ~grey_perc (double, default: 45.0)
 
     The percentage of grey cells. This parameter is used by the node during finding of white-grey frontiers.
 

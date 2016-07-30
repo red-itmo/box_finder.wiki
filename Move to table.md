@@ -17,4 +17,4 @@ To do this it finds any contour on the map, which can be enveloped with a rectan
 3. The _move\_to\_table_ node "asks" the [move\_base](http://wiki.ros.org/move_base) to bring the robot to one of the poses near the found box which are shown on the picture below.
 **distance\_to\_table** and **angle\_with\_table**, which are mentioned on it, - parameters of the _move\_to\_table_ node.
 
-![poses_near_table](https://github.com/red-itmo/box_finder/wiki/poses_near_table.png)
+    ![poses_near_table](https://github.com/red-itmo/box_finder/wiki/poses_near_table.png)

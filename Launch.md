@@ -1,8 +1,8 @@
-This wiki page provides some inforamtion about launching package's software.
+This wiki page provides some information about launching package's software.
 
 ## Launching software from robotino\_config and stage\_config branches
 
-For launching software which is intended to use with the [Stage simulator](http://wiki.ros.org/stage_ros) and the [Robotino](http://www.festo-didactic.com/int-en/learning-systems/education-and-research-robots-robotino/the-complete-robotino-package.htm?fbid=aW50LmVuLjU1Ny4xNy4xOC44NTguNDc1Ng) you fust have to follow instructions from the [Home](https://github.com/red-itmo/box_finder/wiki) page of this wiki. No extra actions are required.
+For launching software which is intended to use with the [Stage simulator](http://wiki.ros.org/stage_ros) and the [Robotino](http://www.festo-didactic.com/int-en/learning-systems/education-and-research-robots-robotino/the-complete-robotino-package.htm?fbid=aW50LmVuLjU1Ny4xNy4xOC44NTguNDc1Ng) you just have to follow instructions from the [Home](https://github.com/red-itmo/box_finder/wiki) page of this wiki. No extra actions are required.
 
 ## Launching software from the master branch
 
@@ -38,4 +38,4 @@ For launching package's software using [Kuka Youbot](http://www.kuka-robotics.co
     `rospack find box_finder`/launch/full_system.sh
     ```
 
-Some of these steps are shown in the [video](will_be_done).
+Some of these steps are shown in the [video](https://www.youtube.com/user/itmo4robots/videos).

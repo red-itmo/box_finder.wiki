@@ -8,7 +8,7 @@ When _automapping_ and _exploration\_server_ nodes work in conjuction, they foll
 2. The _automapping_ node sends this information and possibly list of some excluded\_goals (see below) to the _exploration\_server_ node through "get\_goal\_at\_map" service and starts waiting for an answer.
 3. The _exploration\_server_ node receives the request from _automapping_ node.
 4. The _exploration\_server_ node gets the map of an environment using the [dynamic\_map](http://wiki.ros.org/gmapping) service.
-5. THe _exploration\_server_ node finds the closest to robot pixel of the map which is located on a frontier between grey and white regions on it.
+5. The _exploration\_server_ node finds the closest to robot pixel of the map which is located on a frontier between grey and white regions on it.
 To do this the _exploration\_server_ "scans" pixels around the robot in order shown on the picture below
 
     ![way_of_scanner](https://github.com/red-itmo/box_finder/wiki/way_of_scanner.png)
@@ -43,3 +43,5 @@ The mentioned pose is shown in pink on it.
 10. All described process repeats again.
 
 Both mentioned nodes finish their work when _exploration\_server_ becomes unable to find a new goal (when white-grey frontiers end on the map).
+
+At the beginning of its work (when it doesn't need the _exploration\_server_ node) the _automapping_ node also makes a robot rotating a place. It is needed for creating a map of robot's surroundings.
