@@ -38,4 +38,4 @@ For launching package's software using [Kuka Youbot](http://www.kuka-robotics.co
     `rospack find box_finder`/launch/full_system.sh
     ```
 
-Some of these steps are shown in the [video](https://www.youtube.com/user/itmo4robots/videos).
+Some of these steps are shown in the [video](https://www.youtube.com/watch?v=R1aqnxsJMQ8).
